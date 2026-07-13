@@ -1,0 +1,50 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Application output (runtime data)
+website_new/output/
+
+# User uploads (runtime data)
+website_new/static/uploads/
+
+# Logs
+*.log
+logs/
+
+# Coverage
+htmlcov/
+.coverage
+coverage/
+
+# Distribution
+*.tar.gz
+*.zip
+
+# Misc
+.cache/
+tmp/
+temp/
