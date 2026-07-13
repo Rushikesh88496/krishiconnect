@@ -411,9 +411,6 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 ---
 
-## Author
 
-**Built for the AgriAI Hackathon**
 
-- Contributors: Varad Deshpande, Rushikesh, and team
-- GitHub: [@yourusername](https://github.com/yourusername)
+
